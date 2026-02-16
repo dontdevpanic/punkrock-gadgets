@@ -1,4 +1,4 @@
-# ⚡ PunkRock Gadgets
+# PunkRock Gadgets
 
 **DIY Gear for Loud People** – A handmade electronics shop landing page with punk rock attitude.
 
@@ -19,7 +19,7 @@ I stumbled across [lovable.dev](https://lovable.dev) and wanted to test it out. 
 
 I was thinking about studs, skulls, band merch – you know, the classic punk aesthetic. But lovable surprised me with something different: **A neon-soaked, 80s-inspired electronics shop** selling guitar pedals, synth kits, and noise machines.
 
-It wasn't what I expected, but it was *awesome*. The vibe was less studded leather, more colorful chaos – which, let's be honest, is exactly what punk was about in the 80s when PUNK was still written in capital letters and colors ruled the underground scene.
+It wasn't what I expected, but it was *awesome*. The vibe was less studded leather, more colorful chaos – which, let's be honest, is exactly what punk was about in the 80s when PUNK was still written in capital letters (well... PUNK will never die) and colors ruled the underground scene.
 
 ### Why Rebuild It?
 
@@ -147,7 +147,7 @@ This project is open source and available under the MIT License.
 
 ---
 
-## Acknowledgments
+## Credits
 
 - **lovable.dev** – For the initial inspiration and design concept
 - **The Punk Rockers** – For the fact that DIY means doing it *your* way
