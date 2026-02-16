@@ -1,0 +1,124 @@
+/* ============================================
+   DIY.CSS - PUNKROCK GADGETS
+   ============================================ */
+
+/* ==== LAYOUT ==== */
+
+/* Grid Steps */
+.diy-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+}
+
+/* Step Number */
+.step-number {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.08);
+}
+
+/* Header row inside DIY step */
+.diy-step-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: var(--accent-secondary);
+}
+
+/* ==== DIY SECTION ==== */
+
+.diy-item {
+    position: relative;
+    z-index: 0;
+    border: 2px solid var(--border);
+    padding: 1rem;
+    background: var(--bg-tertiary);
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+.diy-item:hover {
+    z-index: 2;
+    border-color: var(--accent-secondary);
+    box-shadow: 0 12px 28px rgba(0, 255, 0, 0.35);
+    transform: translateY(-2px);
+}
+
+.diy-item h3 {
+    color: var(--accent-secondary);
+    padding: 0 0 1rem;
+}
+
+.diy-item p {
+    font-size: 0.95rem;
+}
+
+.diy-item p.font-mono,
+.diy-step p.font-mono {
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+/* DIY Steps */
+.diy-step {
+    position: relative;
+    background: var(--bg-secondary);
+    border: 2px solid var(--border);
+    padding: 3rem 2rem 2rem;
+
+    transition:
+        border-color 0.3s ease,
+        box-shadow 0.3s ease,
+        transform 0.3s ease;
+}
+
+.diy-step:hover {
+    border-color: var(--accent-secondary);
+    box-shadow: 0 0 8px 1px rgba(0, 255, 0, 0.35);
+    transform: translateY(-2px);
+}
+
+.diy-step:hover h3,
+.diy-step:hover svg {
+    color: var(--accent-tertiary);
+}
+
+/* Step Header */
+.diy-step-header h3 {
+    margin: 0;
+    padding: 0;
+}
+
+/* Step Icon */
+.diy-step-icon {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+    flex-shrink: 0;
+    opacity: 0.85;
+    transform-origin: center;
+
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+}
+
+.diy-step:hover .diy-step-icon {
+    transform: scale(1.5);
+    opacity: 1;
+}
+
+.diy-step p {
+    font-size: 0.95rem;
+}

@@ -1,0 +1,71 @@
+/* ============================================
+   CONTACT.CSS - PUNKROCK GADGETS
+   ============================================ */
+
+/* ==== LAYOUT ==== */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+/* ==== CONTACT SECTION ==== */
+
+/* Contact Info */
+.contact-info h3 {
+    color: var(--accent-primary);
+    padding-left: 0;
+    padding-bottom: 1rem;
+}
+
+.contact-info a {
+    color: var(--accent-secondary);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: var(--accent-tertiary);
+}
+
+/* Contact Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.contact-form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-top: 0.4rem;
+    padding: 0.6rem 0.8rem;
+
+    background: var(--bg-secondary);
+    border: 2px solid var(--border);
+    color: var(--text-primary);
+
+    font-family: var(--font-mono);
+
+    transition: border-color 0.3s ease;
+}
+
+.contact-form input:focus-visible,
+.contact-form textarea:focus-visible {
+    border-color: var(--accent-primary);
+    outline: none;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    margin-left: 2px;
+}

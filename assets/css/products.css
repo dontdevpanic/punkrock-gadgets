@@ -1,0 +1,139 @@
+/* ============================================
+   GADGETS.CSS - PUNKROCK GADGETS
+   ============================================ */
+
+/* ==== LAYOUT  ==== */
+
+.products {
+    background: var(--bg-secondary);
+    position: relative;
+    /* padding: 3rem 0; */
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+}
+
+/* ==== PRODUCTS / CARDS ==== */
+
+.card {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+    background: var(--bg-tertiary);
+    border: var(--border-primary);
+    overflow: hidden;
+
+    transition:
+        box-shadow 0.4s ease,
+        transform 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 1px 1px 15px 6px rgba(255, 0, 128, 0.2);
+    transform: translateY(-2px);
+}
+
+.card-image {
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-image img {
+    transform: scale(1.05);
+}
+
+.card>h3 {
+    color: var(--accent-primary);
+    padding: 1rem;
+    transition: color 0.3s ease;
+}
+
+.card:hover>h3 {
+    color: var(--accent-tertiary);
+}
+
+.card>p {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    padding: 0 1rem 1rem;
+}
+
+/* Product Badges */
+.badge-new,
+.badge-limited,
+.badge-sale {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 3;
+
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.badge-new {
+    background: var(--accent-tertiary);
+    color: var(--bg-tertiary);
+}
+
+.badge-limited {
+    background: var(--accent-primary);
+    color: var(--bg-secondary);
+}
+
+.badge-sale {
+    background: var(--accent-secondary);
+    color: var(--bg-secondary);
+}
+
+/* Card Footer */
+.card-footer {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-top: 1px solid var(--border);
+}
+
+.price {
+    font-family: var(--font-mono);
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--text-primary);
+}
+
+.cart-btn {
+    background: transparent;
+    border: 2px solid var(--accent-primary);
+    color: var(--accent-primary);
+    padding: 0.5rem 1rem;
+
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease;
+}
+
+.cart-btn:hover {
+    background: var(--accent-primary);
+    color: var(--bg-tertiary);
+}
