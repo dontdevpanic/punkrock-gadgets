@@ -2,10 +2,12 @@
 
 **DIY Gear for Loud People** – A handmade electronics shop landing page with punk rock attitude.
 
+[![Live Demo](https://img.shields.io/badge/demo-live-purple)](https://dontdevpanic.github.io/punkrock-gadgets/) &nbsp; 
+[![More Projects](https://img.shields.io/badge/more-projects-steelblue)](https://github.com/dontdevpanic)
+  
+
 ![PunkRock Gadgets](assets/images/punkrock-gadgets-preview.jpg)
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://github.com/dontdevpanic/punkrock-gadgets/)
-[![More Projects](https://img.shields.io/badge/more-projects-blue)](https://github.com/dontdevpanic)
 
 ---
 
@@ -13,7 +15,7 @@
 
 This project started with a simple curiosity: *"What happens if I just ask an AI to build a punk rock website?"*
 
-I stumbled across [lovable.dev](https://lovable.dev) and wanted to test it out. My prompt was embarrassingly short and vague:
+I stumbled across [lovable.dev](https://lovable.dev) and wanted to test it out. My prompt was *embarrassingly* short and vague:
 
 > *"Create a Punkrock Website 'PUNK GADGETS', dark theme with colorful accent colors"*
 
